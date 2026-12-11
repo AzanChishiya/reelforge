@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://reelforge.dev/schemas/manifest-1.0.json",
+  "title": "ReelForge Extension Manifest",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "description",
+    "version",
+    "author",
+    "license",
+    "sdkVersion",
+    "categories",
+    "capabilities",
+    "permissions",
+    "allowedHosts"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$",
+      "minLength": 3,
+      "maxLength": 64,
+      "description": "Globally unique extension id. Reverse-domain notation is recommended."
+    },
+    "name": { "type": "string", "minLength": 2, "maxLength": 60 },
+    "description": { "type": "string", "minLength": 10, "maxLength": 500 },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+(?:-[0-9A-Za-z.-]+)?$",
+      "description": "Semantic version."
+    },
+    "author": { "type": "string", "minLength": 1, "maxLength": 80 },
+    "license": { "type": "string", "minLength": 1, "maxLength": 40 },
+    "repository": { "type": "string", "format": "uri" },
+    "homepage": { "type": "string", "format": "uri" },
+    "icon": { "type": "string", "format": "uri" },
+    "entry": {
+      "type": "string",
+      "pattern": "^[\\w./-]+\\.js$",
+      "description": "Relative path to the ES module entry point."
+    },
+    "sdkVersion": { "type": "string", "pattern": "^\\d+\\.\\d+$" },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "enum": ["movie", "series", "anime", "documentary", "short", "other"]
+      }
+    },
+    "capabilities": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "enum": ["browse", "search", "details", "sources", "subtitles"] }
+    },
+    "permissions": {
+      "type": "array",
+      "items": { "enum": ["browse", "search", "details", "sources", "subtitles"] }
+    },
+    "allowedHosts": {
+      "type": "array",
+      "maxItems": 12,
+      "items": {
+        "type": "string",
+        "pattern": "^(\\*\\.)?[a-z0-9]([a-z0-9-]*[a-z0-9])?(\\.[a-z0-9]([a-z0-9-]*[a-z0-9])?)+$"
+      },
+      "description": "Network hosts the sandbox may contact. Nothing else is reachable."
+    }
+  }
+}

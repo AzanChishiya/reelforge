@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+Allow: /discover
+Allow: /search
+Allow: /extensions
+Allow: /developer
+
+Disallow: /api/
+Disallow: /account
+Disallow: /library
+Disallow: /history
+Disallow: /settings
+Disallow: /admin
+Disallow: /watch/
+Disallow: /login
+
+Sitemap: https://reelforge-one-roan.vercel.app/sitemap.xml

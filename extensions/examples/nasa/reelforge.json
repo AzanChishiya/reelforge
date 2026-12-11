@@ -1,0 +1,16 @@
+{
+  "id": "org.reelforge.nasa",
+  "name": "NASA Films",
+  "description": "Mission films, documentaries and clips from the NASA Image and Video Library, all in the public domain in the United States.",
+  "version": "1.0.0",
+  "author": "ReelForge",
+  "license": "MIT",
+  "repository": "https://github.com/AzanChishiya/reelforge",
+  "homepage": "https://images.nasa.gov",
+  "entry": "extension.js",
+  "sdkVersion": "1.0",
+  "categories": ["documentary", "short", "movie"],
+  "capabilities": ["browse", "search", "details", "sources"],
+  "permissions": ["browse", "search", "details", "sources"],
+  "allowedHosts": ["images-api.nasa.gov"]
+}

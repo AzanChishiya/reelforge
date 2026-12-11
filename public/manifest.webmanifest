@@ -1,0 +1,25 @@
+{
+  "name": "ReelForge",
+  "short_name": "ReelForge",
+  "description": "An open, extensible media discovery and playback platform. Your media. Your sources. One experience.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "orientation": "any",
+  "background_color": "#FBFAF8",
+  "theme_color": "#FBFAF8",
+  "categories": ["entertainment", "video", "utilities"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Discover", "url": "/discover", "description": "Browse public-domain collections" },
+    { "name": "Library", "url": "/library", "description": "Your watchlist and collections" },
+    { "name": "Extensions", "url": "/extensions", "description": "Manage media sources" }
+  ]
+}
